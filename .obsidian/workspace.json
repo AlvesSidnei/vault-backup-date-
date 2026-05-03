@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sem título.md",
-                "mode": "source",
+                "file": "Primeira Nota.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sem título"
+              "title": "Primeira Nota"
             }
           }
         ]
@@ -208,7 +208,8 @@
   },
   "active": "e32ea25ff629f826",
   "lastOpenFiles": [
-    "Sem título.md",
+    "Sem título 1.md",
+    "Primeira Nota.md",
     "Sem título 1",
     "2026-05-03.md",
     "Sem título.canvas",
