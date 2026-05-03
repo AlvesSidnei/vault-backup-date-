@@ -45,3 +45,7 @@
 "event_logs:sources:reimport_progress": {"key":"sources:reimport_progress","ct":3,"first_at":1777834849962,"last_at":1777837281652,"class_name":"EventLog","event_sources":{"run_re_import":3}},
 "event_logs:sources:reimport_completed": {"key":"sources:reimport_completed","ct":3,"first_at":1777834849962,"last_at":1777837281652,"class_name":"EventLog","event_sources":{"run_re_import":3}},
 "event_logs:sources:opened": {"key":"sources:opened","ct":6,"first_at":1777834836959,"last_at":1777837294643,"class_name":"EventLog","event_sources":{"active-leaf-change":6}},
+"event_logs:source:initial_scan_started": {"key":"source:initial_scan_started","ct":1,"first_at":1777838029655,"last_at":1777838029655,"class_name":"EventLog","event_sources":{"init_items":1}},
+"event_logs:source:initial_scan_completed": {"key":"source:initial_scan_completed","ct":1,"first_at":1777838029658,"last_at":1777838029658,"class_name":"EventLog","event_sources":{"init_items":1}},
+"event_logs:source:initial_scan_started": {"key":"source:initial_scan_started","ct":1,"first_at":1777838752816,"last_at":1777838752816,"class_name":"EventLog","event_sources":{"init_items":1}},
+"event_logs:source:initial_scan_completed": {"key":"source:initial_scan_completed","ct":1,"first_at":1777838752819,"last_at":1777838752819,"class_name":"EventLog","event_sources":{"init_items":1}},
