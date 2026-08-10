@@ -185,8 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -205,7 +204,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8d41c641e9e13e30",
+  "active": "80c37ae423ffef67",
   "lastOpenFiles": [
     "Empresas.md",
     "Sem título.md",
