@@ -8,17 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e32ea25ff629f826",
+            "id": "80c37ae423ffef67",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Primeira Nota.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Primeira Nota"
+              "title": "Nova aba"
             }
           }
         ]
@@ -41,7 +37,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorador de arquivos"
@@ -187,7 +185,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -206,10 +205,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e32ea25ff629f826",
+  "active": "8d41c641e9e13e30",
   "lastOpenFiles": [
+    "Empresas.md",
+    "Sem título.md",
+    "GLOBOSUL",
+    "Projetos.md",
+    "2026-08-10.md",
+    "Pessoas.md",
+    "CONEXÕES",
     "Sem título 1.md",
-    "Primeira Nota.md",
     "Sem título 1",
     "2026-05-03.md",
     "Sem título.canvas",
