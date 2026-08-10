@@ -8,13 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "80c37ae423ffef67",
+            "id": "baabf8e6a1e50884",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "EMPRESAS.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "EMPRESAS"
             }
           }
         ]
@@ -204,10 +208,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "80c37ae423ffef67",
+  "active": "baabf8e6a1e50884",
   "lastOpenFiles": [
+    "EMPRESAS.md",
     "Empresas.md",
-    "Sem título.md",
     "GLOBOSUL",
     "Projetos.md",
     "2026-08-10.md",
