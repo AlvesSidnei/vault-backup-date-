@@ -8,16 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a9615628e05a1be8",
-            "type": "leaf",
-            "state": {
-              "type": "crm-view",
-              "state": {},
-              "icon": "contact",
-              "title": "CRM"
-            }
-          },
-          {
             "id": "ca8d4c402f282236",
             "type": "leaf",
             "state": {
@@ -31,8 +21,7 @@
               "title": "Clóvis Faé - Loteador"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -233,7 +222,10 @@
       "zk-prefixer:Criar nova nota única": false,
       "markdown-importer:Abrir importador Markdown": false,
       "random-note:Abrir nota aleatória": false,
-      "vault-crm:Open CRM": false
+      "vault-crm:Open CRM": false,
+      "arcadia-connect:People panel": false,
+      "arcadia-connect:Interaction timeline": false,
+      "arcadia-connect:Deal pipeline": false
     }
   },
   "active": "ca8d4c402f282236",
