@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026.08.13.md",
+                "file": "GLOBO SUL/Clovis Faé.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026.08.13"
+              "title": "Clovis Faé"
             }
           }
         ]
@@ -41,7 +41,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2026.08.13.md",
+                "file": "GLOBO SUL/Clovis Faé.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -192,7 +192,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "2026.08.13.md"
+                "file": "GLOBO SUL/Clovis Faé.md"
               },
               "icon": "lucide-file-signature",
               "title": "Notas de rodapé"
@@ -224,7 +224,7 @@
       "random-note:Abrir nota aleatória": false
     }
   },
-  "active": "966a419d4bd0bf2a",
+  "active": "35dbfaf7013cc251",
   "lastOpenFiles": [
     "2026.08.13.md",
     "RAIMONDI/Clovis Faé.md",
