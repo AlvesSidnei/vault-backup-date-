@@ -11,10 +11,10 @@
             "id": "a9615628e05a1be8",
             "type": "leaf",
             "state": {
-              "type": "empty",
+              "type": "crm-view",
               "state": {},
-              "icon": "lucide-file",
-              "title": "Nova aba"
+              "icon": "contact",
+              "title": "CRM"
             }
           }
         ]
@@ -220,6 +220,18 @@
   },
   "active": "a9615628e05a1be8",
   "lastOpenFiles": [
+    "CRM/Clients/Clóvis Faé.md",
+    "CRM/Clients/GLOBOSUL.md",
+    "CRM/Clients/Raimondi.md",
+    "CRM/Clients/RAIMONDI.md",
+    "CRM/Clients",
+    "CRM/_docs/Templates/Project.md",
+    "CRM/_docs/Templates/Deal.md",
+    "CRM/_docs/Templates/Client.md",
+    "CRM/_docs/Templates",
+    "CRM/_docs/CRM for AI agents.md",
+    "CRM/_docs",
+    "CRM",
     "GLOBO SUL/Clovis Faé.md",
     "Sem título",
     "RAIMONDI/Clovis Faé.md",
@@ -240,7 +252,6 @@
     "Sem título 1.md",
     "2026-05-03.md",
     "1a",
-    "Sem título.base",
     "Orçamento BAOBA.md",
     "Bem-vindo.md",
     "Orçamento SFS - Veolia.md",
