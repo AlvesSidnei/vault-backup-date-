@@ -11,14 +11,10 @@
             "id": "ca8d4c402f282236",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CRM/Deals/Clóvis Faé - Loteador.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Clóvis Faé - Loteador"
+              "title": "Nova aba"
             }
           }
         ]
@@ -96,7 +92,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "CRM/Deals/Clóvis Faé - Loteador.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -221,16 +216,13 @@
       "obsidian-git:Open Git source control": false,
       "zk-prefixer:Criar nova nota única": false,
       "markdown-importer:Abrir importador Markdown": false,
-      "random-note:Abrir nota aleatória": false,
-      "vault-crm:Open CRM": false,
-      "arcadia-connect:People panel": false,
-      "arcadia-connect:Interaction timeline": false,
-      "arcadia-connect:Deal pipeline": false
+      "random-note:Abrir nota aleatória": false
     }
   },
   "active": "ca8d4c402f282236",
   "lastOpenFiles": [
     "Sem título.md",
+    "Sem título",
     "CRM/Deals/Clóvis Faé - Loteador.md",
     "CRM/Deals",
     "CRM/Clients/Clóvis Faé.md",
@@ -246,7 +238,6 @@
     "CRM/_docs",
     "CRM",
     "GLOBO SUL/Clovis Faé.md",
-    "Sem título",
     "RAIMONDI/Clovis Faé.md",
     "2026.08.13.md",
     "Sem título.canvas",
@@ -265,7 +256,6 @@
     "Sem título 1.md",
     "2026-05-03.md",
     "Orçamento BAOBA.md",
-    "Bem-vindo.md",
-    "Orçamento SFS - Veolia.md"
+    "Bem-vindo.md"
   ]
 }
