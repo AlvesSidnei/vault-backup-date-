@@ -193,7 +193,8 @@
               "title": "Notas de rodapé"
             }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -219,7 +220,7 @@
       "random-note:Abrir nota aleatória": false
     }
   },
-  "active": "ca8d4c402f282236",
+  "active": "8d41c641e9e13e30",
   "lastOpenFiles": [
     "Sem título.md",
     "Sem título",
